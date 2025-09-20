@@ -9,7 +9,7 @@ Sanitized, public-facing notes for my homelab and Security+ study. Sensitive det
 - **DNS filtering**: Pi-hole (Raspberry Pi 4 on LAN)  
 - **Primary AP/Hub**: ASUS device running in Access Point mode (central ethernet termination)  
 - **Additional APs**: AP-1 (Library), AP-2 (TV Room), AP-3 (Dining Room)
-
+- **Modem/Gateway**: Motorolla B-12
 > Notes: All internal IPs and device hostnames are redacted for security.
 
 ---
